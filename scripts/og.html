@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body {
+    background: #f1ede2;
+    color: #171a17;
+    font-family: "Archivo", sans-serif;
+    position: relative;
+  }
+  .frame { position: absolute; inset: 26px; border: 1px solid #c7c0b0; }
+  .grid {
+    position: absolute; inset: 0;
+    background-image: linear-gradient(to right, rgba(199,192,176,.42) 1px, transparent 1px), linear-gradient(to bottom, rgba(199,192,176,.28) 1px, transparent 1px);
+    background-size: 100px 100%, 100% 100px;
+    mask-image: linear-gradient(to bottom, black, transparent 92%);
+  }
+  .meta {
+    position: absolute; top: 48px; left: 56px; right: 260px;
+    display: flex; justify-content: space-between; gap: 24px;
+    font-family: "DM Mono", monospace; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #5a5d55;
+  }
+  .name {
+    position: absolute; left: 48px; bottom: 140px;
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 178px; line-height: .76; letter-spacing: -.075em; font-weight: 400;
+  }
+  .name em { color: #7a2e2e; font-style: italic; }
+  .role {
+    position: absolute; left: 58px; bottom: 88px;
+    font-size: 21px; letter-spacing: -.02em; font-weight: 500;
+  }
+  .role span { color: #7a2e2e; }
+  .side {
+    position: absolute; right: 60px; bottom: 92px; width: 280px;
+    font-family: "DM Mono", monospace; font-size: 10px; line-height: 1.8; letter-spacing: .08em; text-transform: uppercase; color: #5a5d55; text-align: right;
+  }
+  .side b { color: #171a17; font-weight: 400; }
+  .mark {
+    position: absolute; right: 70px; top: 58px;
+    width: 150px; height: 150px; border-radius: 50%;
+    background: #171a17; color: #f8f4e9;
+    display: grid; place-items: center;
+    font-family: "Fraunces", Georgia, serif; font-size: 78px; font-style: italic;
+    box-shadow: 0 0 0 10px #f1ede2, 0 0 0 11px #c7c0b0;
+  }
+  .spark { position: absolute; right: 232px; top: 120px; color: #7a2e2e; font-size: 46px; }
+  .dot { position: absolute; left: 56px; top: 100px; width: 8px; height: 8px; border-radius: 50%; background: #7a2e2e; box-shadow: 0 0 0 5px rgba(122,46,46,.12); }
+  .foot {
+    position: absolute; left: 56px; right: 56px; bottom: 34px;
+    border-top: 1px solid #c7c0b0; padding-top: 12px;
+    display: flex; justify-content: space-between;
+    font-family: "DM Mono", monospace; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: #5a5d55;
+  }
+</style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="frame"></div>
+  <div class="meta"><span>Eskişehir, Türkiye · 39°46′N 30°31′E</span><span>Portfolyo / 2026</span></div>
+  <div class="dot"></div>
+  <div class="mark">E</div>
+  <div class="spark">✳</div>
+  <div class="name">EREN<br><em>UÇAN.</em></div>
+  <div class="role">Junior <span>Front-End</span> Developer</div>
+  <div class="side">React · Next.js · TypeScript<br>Tailwind CSS · Figma<br><b>Staj / junior için müsait</b></div>
+  <div class="foot"><span>erenucan26@gmail.com</span><span>github.com/erenstranze</span><span>KozaNOVA · Portfolyo</span></div>
+</body>
+</html>
