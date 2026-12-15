@@ -1,5 +1,3 @@
-import { Marquee } from "./Marquee";
-
 const offscreenItems = [
   {
     title: "Hareket",
@@ -19,16 +17,6 @@ export function Offscreen() {
   return (
     <section className="offscreen" id="offscreen" aria-labelledby="offscreen-title">
       <div className="container">
-        <div className="section-head reveal">
-          <div className="section-index">
-            <b>05</b>
-            <span>Ekran dışı</span>
-          </div>
-          <span className="mono" style={{ color: "rgba(248,244,233,.55)" }}>
-            Hayatın geri kalanı
-          </span>
-        </div>
-
         <h2 className="offscreen-title reveal" id="offscreen-title">
           Ekran dışında
           <br />
@@ -46,20 +34,6 @@ export function Offscreen() {
               <p>{item.text}</p>
             </div>
           ))}
-        </div>
-
-        <div className="offscreen-marquee">
-          <Marquee
-            items={[
-              "DİSİPLİN",
-              "MERAK",
-              "TEKRAR",
-              "DENGE",
-              "ÖĞRENME",
-              "İNŞA ETME",
-            ]}
-            ariaLabel="Ekran dışı değerler"
-          />
         </div>
       </div>
     </section>

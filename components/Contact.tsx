@@ -1,19 +1,12 @@
 import { asset, site, socials } from "@/lib/site";
 import { ArrowUpRight, DownloadIcon } from "./icons";
-import { LocalClock } from "./LocalClock";
+
+const contactSocials = socials.filter((social) => social.href.startsWith("http"));
 
 export function Contact() {
   return (
     <section className="contact-section" id="contact" aria-labelledby="contact-title">
       <div className="container">
-        <div className="section-head reveal">
-          <div className="section-index">
-            <b>06</b>
-            <span>İletişim</span>
-          </div>
-          <span className="label">Müsait</span>
-        </div>
-
         <div className="contact-top">
           <h2 className="contact-title reveal" id="contact-title">
             Bir fikir,
@@ -35,52 +28,24 @@ export function Contact() {
         </a>
 
         <div className="contact-grid">
-          <div className="reveal">
-            <div className="contact-meta">
-              <span>
-                Konum <b>{site.location}</b>
-              </span>
-              <span>
-                Yerel saat <b><LocalClock /></b>
-              </span>
-              <span>
-                Durum <b>Staj / junior</b>
-              </span>
-            </div>
-            <div className="contact-meta">
-              <span>
-                Eğitim <b>{site.university}</b>
-              </span>
-              <span>
-                Program <b>{site.program}</b>
-              </span>
-              <span>
-                İngilizce <b>{site.english}</b>
-              </span>
-            </div>
-            <div style={{ marginTop: 30, display: "flex", flexWrap: "wrap", gap: 12 }}>
-              <a className="button button--solid" href={asset(site.cv)} download>
-                <DownloadIcon />
-                CV indir
-              </a>
-              <a className="button" href={`mailto:${site.email}`}>
-                E-posta gönder <ArrowUpRight />
-              </a>
-            </div>
+          <div className="contact-actions reveal">
+            <a className="button button--solid" href={asset(site.cv)} download>
+              <DownloadIcon />
+              CV indir
+            </a>
+            <a className="button" href={`mailto:${site.email}`}>
+              E-posta gönder <ArrowUpRight />
+            </a>
           </div>
 
           <div className="social-list reveal">
-            {socials.map((social) => (
+            {contactSocials.map((social) => (
               <a
                 className="social-row"
                 key={social.label}
                 href={social.href}
-                target={social.href.startsWith("http") ? "_blank" : undefined}
-                rel={
-                  social.href.startsWith("http")
-                    ? "noopener noreferrer"
-                    : undefined
-                }
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 <span>{social.label}</span>
                 <span>

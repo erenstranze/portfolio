@@ -26,23 +26,11 @@ export default function KozanovaCaseStudy() {
             ← Seçili işlere dön
           </Link>
 
-          <div className="section-index" style={{ marginBottom: 22 }}>
-            <b>01</b>
-            <span>Müşteri projesi / 2025 — 2026</span>
-          </div>
-
           <h1 className="case-title" aria-label="KozaNOVA Gayrimenkul">
             KozaNOVA
             <br />
             <em>Gayrimenkul.</em>
           </h1>
-
-          <div className="case-meta">
-            <span>Rol: Tasarım + Front-end</span>
-            <span>Kapsam: Kurumsal site</span>
-            <span>Konum: Kocaeli</span>
-            <span>Durum: Canlı</span>
-          </div>
 
           <div className="case-hero-grid">
             <p>
@@ -51,7 +39,7 @@ export default function KozanovaCaseStudy() {
               hizmetler, ekip, blog ve iletişim tek bir tutarlı deneyimde
               buluşuyor.
             </p>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
+            <div className="case-actions">
               {project.live && (
                 <a
                   className="button button--solid"
@@ -82,41 +70,39 @@ export default function KozanovaCaseStudy() {
       <div className="case-body container" style={{ paddingInline: 0 }}>
         <aside className="case-aside">
           <h2>Künye</h2>
-          <ul>
-            <li>
-              <strong>Rol</strong>
-              <br />
-              Tasarım + front-end
-            </li>
-            <li>
-              <strong>Yıl</strong>
-              <br />
-              2025 — 2026
-            </li>
-            <li>
-              <strong>Tip</strong>
-              <br />
-              Müşteri projesi
-            </li>
-            <li>
-              <strong>Stack</strong>
-              <br />
-              {project.stack.join(" · ")}
-            </li>
-            <li>
-              <strong>Canlı</strong>
-              <br />
-              <a
-                className="arrow-link"
-                href={project.live}
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{ marginTop: 6 }}
-              >
-                Siteyi aç <ArrowUpRight />
-              </a>
-            </li>
-          </ul>
+          <dl className="case-facts">
+            <div>
+              <dt>Rol</dt>
+              <dd>Tasarım + front-end</dd>
+            </div>
+            <div>
+              <dt>Yıl</dt>
+              <dd>2025 — 2026</dd>
+            </div>
+            <div>
+              <dt>Konum</dt>
+              <dd>Kocaeli</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>{project.stack.join(" · ")}</dd>
+            </div>
+            {project.live && (
+              <div>
+                <dt>Canlı site</dt>
+                <dd>
+                  <a
+                    className="arrow-link"
+                    href={project.live}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Siteyi aç <ArrowUpRight />
+                  </a>
+                </dd>
+              </div>
+            )}
+          </dl>
         </aside>
 
         <div className="case-content">
@@ -162,7 +148,7 @@ export default function KozanovaCaseStudy() {
                 height={1409}
                 loading="lazy"
               />
-              <figcaption>Masaüstü / tamamlanan projeler</figcaption>
+              <figcaption>Masaüstü — tamamlanan projeler</figcaption>
             </figure>
             <figure className="case-gallery-phone">
               <img
@@ -172,7 +158,7 @@ export default function KozanovaCaseStudy() {
                 height={844}
                 loading="lazy"
               />
-              <figcaption>Mobil / ana sayfa</figcaption>
+              <figcaption>Mobil — ana sayfa</figcaption>
             </figure>
           </div>
 
@@ -184,9 +170,12 @@ export default function KozanovaCaseStudy() {
             <li>İyi bir teslim, iyi bir iletişimle başlıyor.</li>
           </ul>
 
-          <div style={{ marginTop: 42, display: "flex", flexWrap: "wrap", gap: 14 }}>
+          <div className="case-actions" style={{ marginTop: 42 }}>
+            <Link className="button button--solid" href="/#contact">
+              Benzer bir iş konuşalım <ArrowUpRight />
+            </Link>
             <a
-              className="button button--solid"
+              className="button"
               href={site.github}
               target="_blank"
               rel="noopener noreferrer"
@@ -194,20 +183,11 @@ export default function KozanovaCaseStudy() {
               <GitHubIcon />
               GitHub profilim
             </a>
-            <a
-              className="button"
-              href={project.live}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Canlı siteyi aç <ArrowUpRight />
-            </a>
           </div>
         </div>
       </div>
 
       <Link className="case-next" href="/#work">
-        <span>Sıradaki</span>
         <strong>Diğer işlere dön</strong>
         <ArrowUpRight />
       </Link>

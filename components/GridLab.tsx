@@ -96,10 +96,6 @@ export function GridLab() {
 
   return (
     <article className="lab-card lab-card--dark reveal">
-      <div className="lab-card-head">
-        <span>02 / Grid lab</span>
-        <span>İmlece tepki</span>
-      </div>
       <div className="grid-stage" ref={stageRef}>
         <div
           className="dot-grid"
@@ -114,7 +110,7 @@ export function GridLab() {
             <span className="dot" key={index} />
           ))}
         </div>
-        <span className="grid-caption">İmleci gezdir / noktalar uyansın</span>
+        <span className="grid-caption">İmleci gezdir, noktalar uyansın.</span>
       </div>
       <p className="lab-note">
         Küçük bir etkileşim, sayfayı hatırlanır kılar. Yeter ki amaçsız

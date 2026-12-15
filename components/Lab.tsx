@@ -5,14 +5,6 @@ export function Lab() {
   return (
     <section className="section lab-section" id="lab" aria-labelledby="lab-title">
       <div className="container">
-        <div className="section-head reveal">
-          <div className="section-index">
-            <b>04</b>
-            <span>Lab</span>
-          </div>
-          <span className="mono muted">Küçük denemeler</span>
-        </div>
-
         <div className="work-intro">
           <h2 className="section-title reveal" id="lab-title">
             Bazen sadece
@@ -25,7 +17,7 @@ export function Lab() {
           </p>
         </div>
 
-        <div className="lab-grid" style={{ marginTop: "clamp(44px, 6vw, 82px)" }}>
+        <div className="lab-grid">
           <TypeLab />
           <GridLab />
         </div>

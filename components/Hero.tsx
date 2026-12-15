@@ -1,31 +1,9 @@
 import { asset, site } from "@/lib/site";
 import { ArrowDown, DownloadIcon, GitHubIcon, LinkedInIcon, MailIcon } from "./icons";
-import { Marquee } from "./Marquee";
-import { Seal } from "./Seal";
-
-const heroTags = [
-  "HTML",
-  "CSS",
-  "JavaScript",
-  "React",
-  "Next.js",
-  "TypeScript",
-  "Tailwind",
-  "Figma",
-  "Git",
-  "Vercel",
-];
 
 export function Hero() {
   return (
     <section className="hero" aria-labelledby="hero-title">
-      <div className="hero-meta">
-        <span>Junior Front-End Developer / Portfolyo 2026</span>
-        <span>
-          Eskişehir, TR <span aria-hidden="true">·</span> {site.coordinates}
-        </span>
-      </div>
-
       <div className="hero-grid">
         <div className="hero-copy">
           <p className="hero-status">
@@ -48,9 +26,9 @@ export function Hero() {
               arayüzler kuruyorum.
             </p>
             <p className="hero-lead">
-              Eskişehir&apos;de yaşıyorum. Anadolu Üniversitesi Front End
+              Eskişehir&apos;de yaşıyorum; Anadolu Üniversitesi Front End
               öğrencisiyim. KozaNOVA Gayrimenkul&apos;ün sitesini tasarladım ve
-              geliştirdim; şimdi yeni işler üretmeye devam ediyorum.
+              geliştirdim.
             </p>
           </div>
 
@@ -93,36 +71,19 @@ export function Hero() {
         </div>
 
         <div className="hero-side">
-          <div>
-            <div className="avatar-wrap">
-              <span className="avatar-ring" aria-hidden="true" />
-              <span className="avatar">
-                <img
-                  src={asset("/images/eren-ucan-avatar.webp")}
-                  alt="Eren Uçan"
-                  width={420}
-                  height={420}
-                />
-              </span>
-            </div>
-            <p className="avatar-note">Eskişehir · 2026</p>
+          <div className="avatar-wrap">
+            <span className="avatar-ring" aria-hidden="true" />
+            <span className="avatar">
+              <img
+                src={asset("/images/eren-ucan-avatar.webp")}
+                alt="Eren Uçan"
+                width={420}
+                height={420}
+              />
+            </span>
           </div>
-          <Seal />
+          <p className="avatar-note">Eskişehir · 2026</p>
         </div>
-      </div>
-
-      <div className="hero-foot">
-        <a className="hero-scroll" href="#work">
-          Keşfet <b aria-hidden="true">↓</b>
-        </a>
-        <span className="mono muted">WEB · TASARIM · KOD · MERAK</span>
-      </div>
-
-      <div className="hero-marquee">
-        <Marquee
-          items={heroTags}
-          ariaLabel="Kullandığım teknolojiler"
-        />
       </div>
     </section>
   );

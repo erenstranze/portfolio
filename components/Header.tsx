@@ -3,15 +3,15 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { asset, site, socials } from "@/lib/site";
+import { asset, site } from "@/lib/site";
 import { DownloadIcon, GitHubIcon, LinkedInIcon, MailIcon } from "./icons";
 
 const navItems = [
-  { label: "İşler", href: "/#work", short: "01" },
-  { label: "Hakkımda", href: "/#about", short: "02" },
-  { label: "Yetenekler", href: "/#skills", short: "03" },
-  { label: "Lab", href: "/#lab", short: "04" },
-  { label: "İletişim", href: "/#contact", short: "05" },
+  { label: "İşler", href: "/#work" },
+  { label: "Hakkımda", href: "/#about" },
+  { label: "Yetenekler", href: "/#skills" },
+  { label: "Lab", href: "/#lab" },
+  { label: "İletişim", href: "/#contact" },
 ];
 
 export function Header() {
@@ -63,7 +63,6 @@ export function Header() {
         <Link className="wordmark" href="/" aria-label="Eren Uçan, ana sayfa">
           EREN<span>.</span>
         </Link>
-        <span className="header-note">Portfolyo / 2026</span>
 
         <nav className="site-nav" aria-label="Ana menü">
           {navItems.map((item) => (
@@ -80,7 +79,7 @@ export function Header() {
           aria-label="CV'yi indir"
         >
           <DownloadIcon />
-          CV
+          CV indir
         </a>
 
         <button
@@ -111,7 +110,6 @@ export function Header() {
               onClick={() => setOpen(false)}
             >
               {item.label}
-              <span>{item.short}</span>
             </a>
           ))}
         </nav>
@@ -141,7 +139,7 @@ export function Header() {
           </a>
           <a className="arrow-link" href={asset(site.cv)} download>
             <DownloadIcon />
-            CV
+            CV indir
           </a>
         </div>
       </div>

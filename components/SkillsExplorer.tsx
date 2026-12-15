@@ -41,14 +41,8 @@ export function SkillsExplorer() {
             onClick={() => setActive(index)}
             aria-pressed={active === index}
           >
-            <span className="skill-no">
-              {String(index + 1).padStart(2, "0")}
-            </span>
             <span className="skill-name">{item.name}</span>
             <span className="skill-group">{item.group}</span>
-            <span className="skill-arrow" aria-hidden="true">
-              ↗
-            </span>
           </button>
         ))}
       </div>

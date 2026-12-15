@@ -16,10 +16,6 @@ export function TypeLab() {
 
   return (
     <article className="lab-card reveal">
-      <div className="lab-card-head">
-        <span>01 / Type lab</span>
-        <span>Değişken tipografi</span>
-      </div>
       <div className="type-stage">
         <p
           className="type-word"

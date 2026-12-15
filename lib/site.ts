@@ -18,12 +18,10 @@ export const site = {
   linkedin:
     "https://www.linkedin.com/in/eren-u%C3%A7an-1b291439a/",
   location: "Eskişehir, Türkiye",
-  coordinates: "39°46′N 30°31′E",
   university: "Anadolu Üniversitesi",
   program: "Front End",
   english: "B1",
-  availability: "Staj / junior pozisyonlar için müsait",
-  availabilityShort: "MÜSAİT",
+  availability: "Staj ve junior pozisyonlar için müsaitim",
   description:
     "Eskişehir merkezli junior front-end developer. Anadolu Üniversitesi Front End öğrencisi. KozaNOVA Gayrimenkul sitesini tasarladı ve geliştirdi. React, Next.js, TypeScript ve Tailwind ile erişilebilir arayüzler kuruyor.",
   url: siteUrl,
@@ -144,7 +142,6 @@ export const skills: Skill[] = [
 
 export type Project = {
   slug: string;
-  index: string;
   title: string;
   subtitle: string;
   type: string;
@@ -162,7 +159,6 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "kozanova",
-    index: "01",
     title: "KozaNOVA Gayrimenkul",
     subtitle: "Müşteri projesi · Tasarım + Front-end",
     type: "Müşteri projesi",
@@ -180,7 +176,6 @@ export const projects: Project[] = [
   },
   {
     slug: "portfolio",
-    index: "02",
     title: "Bu portfolyo",
     subtitle: "Kişisel proje · Tasarım + kod",
     type: "Kişisel proje",

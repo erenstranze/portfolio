@@ -8,14 +8,6 @@ export function Work() {
   return (
     <section className="section work-section" id="work" aria-labelledby="work-title">
       <div className="container">
-        <div className="section-head reveal">
-          <div className="section-index">
-            <b>01</b>
-            <span>Seçili işler</span>
-          </div>
-          <span className="mono muted">2025 — 2026</span>
-        </div>
-
         <div className="work-intro">
           <h2 className="section-title reveal" id="work-title">
             Bazı şeyleri
@@ -36,9 +28,6 @@ export function Work() {
                   <span className="browser-dot" />
                   <span className="browser-dot" />
                   <span className="browser-dot" />
-                  <span className="browser-url">
-                    kozanovagayrimenkul.com
-                  </span>
                 </div>
                 <img
                   src={asset(featured.image)}
@@ -48,23 +37,13 @@ export function Work() {
                   loading="eager"
                 />
               </div>
-              {featured.live && (
-                <span className="project-live-badge">
-                  <span className="status-dot" aria-hidden="true" />
-                  Canlı sitede
-                </span>
-              )}
             </div>
 
             <div className="project-copy">
-              <div className="project-kicker">
-                <b>{featured.index}</b>
-                <span>{featured.type}</span>
-                <span aria-hidden="true">/</span>
-                <span>{featured.year}</span>
-              </div>
+              <p className="project-meta">
+                {featured.subtitle} · <span className="nowrap">{featured.year}</span>
+              </p>
               <h3 className="project-title">{featured.title}</h3>
-              <p className="project-subtitle">{featured.subtitle}</p>
               <p className="project-summary">{featured.summary}</p>
               <div className="project-tags" aria-label="Kullanılan teknolojiler">
                 {featured.stack.map((tag) => (
@@ -105,14 +84,10 @@ export function Work() {
                 />
               </div>
               <div className="project-card-body">
-                <div className="project-kicker">
-                  <b>{project.index}</b>
-                  <span>{project.type}</span>
-                  <span aria-hidden="true">/</span>
-                  <span>{project.year}</span>
-                </div>
+                <p className="project-meta">
+                  {project.subtitle} · <span className="nowrap">{project.year}</span>
+                </p>
                 <h3 className="project-card-title">{project.title}</h3>
-                <p className="project-card-meta">{project.subtitle}</p>
                 <p className="project-card-text">{project.summary}</p>
                 <div className="project-tags">
                   {project.stack.map((tag) => (
@@ -142,12 +117,10 @@ export function Work() {
                       GitHub
                     </a>
                   )}
-                  {project.slug !== "portfolio" ? (
+                  {project.slug !== "portfolio" && (
                     <Link className="arrow-link" href={`/work/${project.slug}`}>
                       Detay <ArrowUpRight />
                     </Link>
-                  ) : (
-                    <span className="mono muted">{project.year}</span>
                   )}
                 </div>
               </div>
@@ -155,7 +128,7 @@ export function Work() {
           ))}
         </div>
 
-        <div className="reveal" style={{ marginTop: 36 }}>
+        <div className="reveal work-github">
           <a
             className="arrow-link"
             href={site.github}
